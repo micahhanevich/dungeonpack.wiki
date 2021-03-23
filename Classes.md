@@ -1,4 +1,3 @@
-# Classes
 Class Overview Page
 
 ### Guardian
